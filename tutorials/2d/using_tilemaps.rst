@@ -9,6 +9,7 @@ Using TileMaps
     please read :ref:`doc_using_tilesets` first as you will need a TileSet
     to create a TileMap.
 
+
 Introduction
 ------------
 
@@ -122,11 +123,11 @@ Selecting tiles to use for painting
 First, if you've created additional layers above, make sure you've selected the
 layer you wish to paint on:
 
-.. figure:: img/using_tilemaps_select_layer.webp
+.. figure:: img/using_tilemaplayers_select_layer.png
    :align: center
-   :alt: Selecting a layer to paint on in the TileMap editor
+   :alt: Selecting a tile map layer to paint on in the TileMap editor
 
-   Selecting a layer to paint on in the TileMap editor
+   Selecting a TileMapLayer in the scene tree to paint on in the TileMap editor
 
 .. tip::
 
